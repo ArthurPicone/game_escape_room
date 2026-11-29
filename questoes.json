@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "Para entrar disfarçado no Banco Central, cada invasor escolhe 1 de 4 macacões vermelhos, 1 de 3 máscaras e 1 de 2 pares de luvas. Quantos disfarces diferentes podem ser montados?",
+    "alternativas": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "resposta_correta": "24",
+    "resolucao_detalhada": "Pelo Princípio Fundamental da Contagem (PFC), multiplicamos as opções de cada etapa independente:\n4 (macacões) × 3 (máscaras) × 2 (luvas) = 24 disfarces."
+  },
+  {
+    "id": 2,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "Do esconderijo até o túnel B existem 3 caminhos, e do túnel B até a saída existem 4 caminhos. De quantas maneiras a equipe pode ir do esconderijo até a saída passando pelo túnel B?",
+    "alternativas": [
+      "7",
+      "12",
+      "16",
+      "24"
+    ],
+    "resposta_correta": "12",
+    "resolucao_detalhada": "São duas etapas sucessivas: escolher o caminho até B (3 opções) e depois de B até a saída (4 opções).\nPFC: 3 × 4 = 12 rotas.\nAtenção: somar (3 + 4 = 7) seria errado, pois as etapas acontecem em sequência, não como alternativas."
+  },
+  {
+    "id": 3,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "O painel do portão externo aceita uma senha de 3 dígitos (0 a 9), podendo repetir algarismos. Quantas senhas são possíveis?",
+    "alternativas": [
+      "30",
+      "720",
+      "999",
+      "1.000"
+    ],
+    "resposta_correta": "1.000",
+    "resolucao_detalhada": "Cada uma das 3 posições pode receber qualquer um dos 10 algarismos (com repetição).\nPFC: 10 × 10 × 10 = 10³ = 1.000 senhas (de 000 a 999)."
+  },
+  {
+    "id": 4,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "O crachá falso dos funcionários tem um código com 2 letras (26 letras do alfabeto, podendo repetir) seguidas de 1 algarismo (0 a 9). Quantos códigos diferentes existem?",
+    "alternativas": [
+      "676",
+      "3.250",
+      "6.500",
+      "6.760"
+    ],
+    "resposta_correta": "6.760",
+    "resolucao_detalhada": "São 3 posições: letra, letra e algarismo, com repetição permitida.\nPFC: 26 × 26 × 10 = 676 × 10 = 6.760 códigos."
+  },
+  {
+    "id": 5,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "O Professor precisa escolher 1 van de fuga entre 5 disponíveis e 1 rota entre 6 rotas mapeadas. Quantos planos de fuga (van + rota) ele pode montar?",
+    "alternativas": [
+      "11",
+      "25",
+      "30",
+      "36"
+    ],
+    "resposta_correta": "30",
+    "resolucao_detalhada": "Escolher a van (5 opções) e escolher a rota (6 opções) são decisões independentes.\nPFC: 5 × 6 = 30 planos de fuga."
+  },
+  {
+    "id": 6,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "Um painel de segurança tem 4 interruptores, e cada um pode estar LIGADO ou DESLIGADO. Quantas configurações diferentes o painel pode assumir?",
+    "alternativas": [
+      "4",
+      "8",
+      "16",
+      "24"
+    ],
+    "resposta_correta": "16",
+    "resolucao_detalhada": "Cada interruptor tem 2 estados possíveis, e são 4 interruptores independentes.\nPFC: 2 × 2 × 2 × 2 = 2⁴ = 16 configurações."
+  },
+  {
+    "id": 7,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "Um cofre antigo tem 3 discos giratórios, cada um com 6 símbolos diferentes. Quantas combinações de abertura são possíveis?",
+    "alternativas": [
+      "18",
+      "120",
+      "216",
+      "729"
+    ],
+    "resposta_correta": "216",
+    "resolucao_detalhada": "Cada disco pode parar em qualquer um dos 6 símbolos, independentemente dos outros.\nPFC: 6 × 6 × 6 = 6³ = 216 combinações."
+  },
+  {
+    "id": 8,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "A placa falsa do carro de fuga terá 3 letras (26 opções cada, com repetição) seguidas de 4 algarismos (10 opções cada, com repetição). Quantas placas podem ser fabricadas?",
+    "alternativas": [
+      "1.757.600",
+      "17.576.000",
+      "78.624.000",
+      "175.760.000"
+    ],
+    "resposta_correta": "175.760.000",
+    "resolucao_detalhada": "São 7 posições independentes: 3 letras e 4 algarismos.\nPFC: 26 × 26 × 26 × 10 × 10 × 10 × 10 = 17.576 × 10.000 = 175.760.000 placas."
+  },
+  {
+    "id": 9,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "Para os crachás falsificados, a equipe pode escolher 1 entre 5 cores de fundo e 1 entre 8 cargos fictícios. Quantos modelos diferentes de crachá podem ser impressos?",
+    "alternativas": [
+      "13",
+      "35",
+      "40",
+      "48"
+    ],
+    "resposta_correta": "40",
+    "resolucao_detalhada": "Cor de fundo (5 opções) e cargo (8 opções) são escolhas independentes.\nPFC: 5 × 8 = 40 modelos."
+  },
+  {
+    "id": 10,
+    "fase": 1,
+    "nivel": "Fácil",
+    "enunciado": "Uma central elétrica tem 3 alavancas com 3 posições cada e 2 chaves com 2 posições cada. Quantas configurações diferentes a central pode ter?",
+    "alternativas": [
+      "13",
+      "36",
+      "72",
+      "108"
+    ],
+    "resposta_correta": "108",
+    "resolucao_detalhada": "Alavancas: 3 × 3 × 3 = 27 possibilidades.\nChaves: 2 × 2 = 4 possibilidades.\nPFC: 27 × 4 = 108 configurações."
+  },
+  {
+    "id": 11,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "A senha do Hall dos Lasers é um anagrama da palavra COFRE. Quantos anagramas essa palavra possui?",
+    "alternativas": [
+      "25",
+      "60",
+      "120",
+      "720"
+    ],
+    "resposta_correta": "120",
+    "resolucao_detalhada": "COFRE tem 5 letras, todas distintas.\nPermutação simples: P₅ = 5! = 5 × 4 × 3 × 2 × 1 = 120 anagramas."
+  },
+  {
+    "id": 12,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "Seis integrantes da equipe precisam atravessar o corredor de lasers em fila indiana. De quantas maneiras diferentes eles podem se organizar na fila?",
+    "alternativas": [
+      "36",
+      "120",
+      "720",
+      "5.040"
+    ],
+    "resposta_correta": "720",
+    "resolucao_detalhada": "Organizar 6 pessoas distintas em fila é uma permutação simples.\nP₆ = 6! = 6 × 5 × 4 × 3 × 2 × 1 = 720 maneiras."
+  },
+  {
+    "id": 13,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "Quantos anagramas da palavra MOEDA começam com a letra M?",
+    "alternativas": [
+      "6",
+      "24",
+      "60",
+      "120"
+    ],
+    "resposta_correta": "24",
+    "resolucao_detalhada": "Fixamos o M na primeira posição. Sobram 4 letras distintas (O, E, D, A) para as 4 posições restantes.\nP₄ = 4! = 4 × 3 × 2 × 1 = 24 anagramas."
+  },
+  {
+    "id": 14,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "Quantos anagramas possui a palavra PAPEL?",
+    "alternativas": [
+      "24",
+      "30",
+      "60",
+      "120"
+    ],
+    "resposta_correta": "60",
+    "resolucao_detalhada": "PAPEL tem 5 letras, com a letra P repetida 2 vezes.\nPermutação com repetição: P₅⁽²⁾ = 5! / 2! = 120 / 2 = 60 anagramas."
+  },
+  {
+    "id": 15,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "O código de desativação dos lasers é um anagrama da palavra DINHEIRO. Quantos anagramas essa palavra possui?",
+    "alternativas": [
+      "5.040",
+      "10.080",
+      "20.160",
+      "40.320"
+    ],
+    "resposta_correta": "20.160",
+    "resolucao_detalhada": "DINHEIRO tem 8 letras: D, I, N, H, E, I, R, O. A letra I aparece 2 vezes.\nPermutação com repetição: 8! / 2! = 40.320 / 2 = 20.160 anagramas."
+  },
+  {
+    "id": 16,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "Uma senha deve usar exatamente os algarismos 1, 1, 2, 2 e 3 (todos, uma vez cada posição). Quantas senhas diferentes podem ser formadas?",
+    "alternativas": [
+      "10",
+      "30",
+      "60",
+      "120"
+    ],
+    "resposta_correta": "30",
+    "resolucao_detalhada": "São 5 algarismos com o 1 repetido 2 vezes e o 2 repetido 2 vezes.\nPermutação com repetição: 5! / (2! × 2!) = 120 / 4 = 30 senhas."
+  },
+  {
+    "id": 17,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "A integrante TÓQUIO quer usar seu codinome como senha embaralhada. Quantos anagramas possui a palavra TOQUIO (sem acento)?",
+    "alternativas": [
+      "120",
+      "180",
+      "360",
+      "720"
+    ],
+    "resposta_correta": "360",
+    "resolucao_detalhada": "TOQUIO tem 6 letras: T, O, Q, U, I, O. A letra O aparece 2 vezes.\nPermutação com repetição: 6! / 2! = 720 / 2 = 360 anagramas."
+  },
+  {
+    "id": 18,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "Quantos anagramas possui a palavra NAIROBI?",
+    "alternativas": [
+      "1.260",
+      "2.520",
+      "2.880",
+      "5.040"
+    ],
+    "resposta_correta": "2.520",
+    "resolucao_detalhada": "NAIROBI tem 7 letras: N, A, I, R, O, B, I. A letra I aparece 2 vezes.\nPermutação com repetição: 7! / 2! = 5.040 / 2 = 2.520 anagramas."
+  },
+  {
+    "id": 19,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "O alarme do hall emite uma sequência de 5 bipes: 3 curtos e 2 longos. Quantas sequências diferentes de bipes são possíveis?",
+    "alternativas": [
+      "6",
+      "10",
+      "20",
+      "120"
+    ],
+    "resposta_correta": "10",
+    "resolucao_detalhada": "Temos 5 sinais, sendo 3 iguais (curtos) e 2 iguais (longos).\nPermutação com repetição: 5! / (3! × 2!) = 120 / (6 × 2) = 120 / 12 = 10 sequências."
+  },
+  {
+    "id": 20,
+    "fase": 2,
+    "nivel": "Básico",
+    "enunciado": "Quantos anagramas possui a palavra ASSALTO?",
+    "alternativas": [
+      "630",
+      "1.260",
+      "2.520",
+      "5.040"
+    ],
+    "resposta_correta": "1.260",
+    "resolucao_detalhada": "ASSALTO tem 7 letras: A, S, S, A, L, T, O. A letra A aparece 2 vezes e a letra S aparece 2 vezes.\nPermutação com repetição: 7! / (2! × 2!) = 5.040 / 4 = 1.260 anagramas."
+  },
+  {
+    "id": 21,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "O servidor principal exige uma senha de 4 algarismos DISTINTOS (0 a 9). Quantas senhas são possíveis?",
+    "alternativas": [
+      "210",
+      "4.536",
+      "5.040",
+      "10.000"
+    ],
+    "resposta_correta": "5.040",
+    "resolucao_detalhada": "A ordem dos algarismos importa e não há repetição: arranjo simples de 10 elementos tomados 4 a 4.\nA₁₀,₄ = 10! / (10 − 4)! = 10 × 9 × 8 × 7 = 5.040 senhas."
+  },
+  {
+    "id": 22,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Entre 8 membros da equipe, serão escolhidos um líder e um vice-líder para a sala de servidores. De quantas maneiras isso pode ser feito?",
+    "alternativas": [
+      "16",
+      "28",
+      "56",
+      "64"
+    ],
+    "resposta_correta": "56",
+    "resolucao_detalhada": "Os cargos são diferentes, então a ordem importa (líder ≠ vice).\nA₈,₂ = 8! / 6! = 8 × 7 = 56 maneiras."
+  },
+  {
+    "id": 23,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Um código de acesso é formado por 3 letras DISTINTAS do alfabeto de 26 letras. Quantos códigos são possíveis?",
+    "alternativas": [
+      "2.600",
+      "7.800",
+      "15.600",
+      "17.576"
+    ],
+    "resposta_correta": "15.600",
+    "resolucao_detalhada": "A ordem importa e as letras não se repetem: arranjo simples.\nA₂₆,₃ = 26 × 25 × 24 = 15.600 códigos."
+  },
+  {
+    "id": 24,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Existem 10 cofres de servidor, e a equipe precisa abrir 3 deles, um após o outro, em uma ordem definida. Quantas sequências de abertura são possíveis?",
+    "alternativas": [
+      "30",
+      "120",
+      "720",
+      "1.000"
+    ],
+    "resposta_correta": "720",
+    "resolucao_detalhada": "Escolher 3 cofres entre 10 em que a ordem de abertura importa: arranjo simples.\nA₁₀,₃ = 10 × 9 × 8 = 720 sequências."
+  },
+  {
+    "id": 25,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "O Professor precisa definir uma 1ª, uma 2ª e uma 3ª opção de rota de fuga, escolhidas entre 7 rotas possíveis. Quantas listas ordenadas ele pode montar?",
+    "alternativas": [
+      "21",
+      "35",
+      "210",
+      "343"
+    ],
+    "resposta_correta": "210",
+    "resolucao_detalhada": "As posições (1ª, 2ª e 3ª opção) são diferentes, então a ordem importa e não há repetição.\nA₇,₃ = 7 × 6 × 5 = 210 listas."
+  },
+  {
+    "id": 26,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Uma senha de 3 algarismos deve usar apenas algarismos ÍMPARES e todos DISTINTOS. Quantas senhas são possíveis?",
+    "alternativas": [
+      "10",
+      "15",
+      "60",
+      "125"
+    ],
+    "resposta_correta": "60",
+    "resolucao_detalhada": "Os algarismos ímpares são 1, 3, 5, 7 e 9 (5 opções). A ordem importa e não pode repetir.\nA₅,₃ = 5 × 4 × 3 = 60 senhas."
+  },
+  {
+    "id": 27,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Há 6 disfarces diferentes no vestiário e 4 integrantes, e cada um deve vestir um disfarce diferente. De quantas maneiras os disfarces podem ser distribuídos?",
+    "alternativas": [
+      "15",
+      "24",
+      "360",
+      "1.296"
+    ],
+    "resposta_correta": "360",
+    "resolucao_detalhada": "Cada pessoa é distinta, então importa QUEM fica com QUAL disfarce: arranjo simples.\nA₆,₄ = 6 × 5 × 4 × 3 = 360 maneiras."
+  },
+  {
+    "id": 28,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Uma senha é formada por 2 letras distintas (26 letras) seguidas de 2 algarismos distintos (0 a 9). Quantas senhas são possíveis?",
+    "alternativas": [
+      "6.500",
+      "29.250",
+      "58.500",
+      "67.600"
+    ],
+    "resposta_correta": "58.500",
+    "resolucao_detalhada": "Letras: A₂₆,₂ = 26 × 25 = 650.\nAlgarismos: A₁₀,₂ = 10 × 9 = 90.\nPFC: 650 × 90 = 58.500 senhas."
+  },
+  {
+    "id": 29,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Entre 9 membros da equipe, 4 serão escolhidos para funções diferentes: hacker, vigia, negociador e mensageiro. De quantas maneiras as funções podem ser preenchidas?",
+    "alternativas": [
+      "126",
+      "1.512",
+      "3.024",
+      "6.561"
+    ],
+    "resposta_correta": "3.024",
+    "resolucao_detalhada": "As funções são distintas, então a ordem importa.\nA₉,₄ = 9 × 8 × 7 × 6 = 3.024 maneiras."
+  },
+  {
+    "id": 30,
+    "fase": 3,
+    "nivel": "Intermediário",
+    "enunciado": "Um teclado de segurança tem 12 teclas, e a senha é formada por 3 teclas DISTINTAS pressionadas em sequência. Quantas senhas são possíveis?",
+    "alternativas": [
+      "220",
+      "660",
+      "1.320",
+      "1.728"
+    ],
+    "resposta_correta": "1.320",
+    "resolucao_detalhada": "A ordem de pressionar importa e não há repetição: arranjo simples.\nA₁₂,₃ = 12 × 11 × 10 = 1.320 senhas."
+  },
+  {
+    "id": 31,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "Dos 8 membros da equipe, 3 serão escolhidos para descer à antecâmara blindada. Quantos grupos diferentes podem ser formados?",
+    "alternativas": [
+      "24",
+      "56",
+      "112",
+      "336"
+    ],
+    "resposta_correta": "56",
+    "resolucao_detalhada": "Num grupo a ordem não importa: combinação simples.\nC₈,₃ = 8! / (3! × 5!) = (8 × 7 × 6) / (3 × 2 × 1) = 336 / 6 = 56 grupos."
+  },
+  {
+    "id": 32,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "A mochila comporta 4 ferramentas, escolhidas entre 10 disponíveis. Quantas seleções diferentes de ferramentas são possíveis?",
+    "alternativas": [
+      "40",
+      "210",
+      "420",
+      "5.040"
+    ],
+    "resposta_correta": "210",
+    "resolucao_detalhada": "Só importa QUAIS ferramentas vão, não a ordem: combinação simples.\nC₁₀,₄ = (10 × 9 × 8 × 7) / (4 × 3 × 2 × 1) = 5.040 / 24 = 210 seleções."
+  },
+  {
+    "id": 33,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "Para abrir a porta blindada, é preciso girar ao mesmo tempo 2 chaves, escolhidas entre 6 chaves do molho. Quantos pares de chaves podem ser escolhidos?",
+    "alternativas": [
+      "12",
+      "15",
+      "30",
+      "36"
+    ],
+    "resposta_correta": "15",
+    "resolucao_detalhada": "As chaves são giradas juntas, então a ordem não importa.\nC₆,₂ = (6 × 5) / (2 × 1) = 30 / 2 = 15 pares."
+  },
+  {
+    "id": 34,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "Existem 12 túneis de ventilação, e 5 deles serão escolhidos para receber câmeras falsas. Quantas escolhas são possíveis?",
+    "alternativas": [
+      "60",
+      "396",
+      "792",
+      "95.040"
+    ],
+    "resposta_correta": "792",
+    "resolucao_detalhada": "Só importa quais túneis recebem câmeras: combinação simples.\nC₁₂,₅ = (12 × 11 × 10 × 9 × 8) / (5 × 4 × 3 × 2 × 1) = 95.040 / 120 = 792 escolhas."
+  },
+  {
+    "id": 35,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "Na antecâmara há 7 sensores no chão, sem que 3 deles estejam alinhados. Quantos triângulos de segurança podem ser formados com vértices nesses sensores?",
+    "alternativas": [
+      "21",
+      "35",
+      "70",
+      "210"
+    ],
+    "resposta_correta": "35",
+    "resolucao_detalhada": "Um triângulo fica determinado por 3 pontos não colineares, e a ordem dos vértices não importa.\nC₇,₃ = (7 × 6 × 5) / (3 × 2 × 1) = 210 / 6 = 35 triângulos."
+  },
+  {
+    "id": 36,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "Cada um dos 9 integrantes precisa trocar uma mensagem criptografada com cada um dos outros, uma única vez por dupla. Quantas trocas de mensagem acontecem?",
+    "alternativas": [
+      "18",
+      "36",
+      "72",
+      "81"
+    ],
+    "resposta_correta": "36",
+    "resolucao_detalhada": "Cada troca corresponde a uma dupla, e a dupla (A, B) é a mesma que (B, A).\nC₉,₂ = (9 × 8) / 2 = 36 trocas."
+  },
+  {
+    "id": 37,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "Uma equipe de 4 pessoas será formada com 2 homens escolhidos entre 5 e 2 mulheres escolhidas entre 4. Quantas equipes diferentes podem ser formadas?",
+    "alternativas": [
+      "16",
+      "30",
+      "60",
+      "126"
+    ],
+    "resposta_correta": "60",
+    "resolucao_detalhada": "Escolha dos homens: C₅,₂ = 10. Escolha das mulheres: C₄,₂ = 6.\nPFC: 10 × 6 = 60 equipes."
+  },
+  {
+    "id": 38,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "No carrinho cabem 3 barras de ouro, escolhidas entre 15 barras numeradas. Quantas seleções diferentes de barras são possíveis?",
+    "alternativas": [
+      "45",
+      "455",
+      "910",
+      "2.730"
+    ],
+    "resposta_correta": "455",
+    "resolucao_detalhada": "A ordem em que as barras são colocadas não importa: combinação simples.\nC₁₅,₃ = (15 × 14 × 13) / (3 × 2 × 1) = 2.730 / 6 = 455 seleções."
+  },
+  {
+    "id": 39,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "A antecâmara tem formato de octógono, e cabos de alarme ligam cada par de vértices NÃO consecutivos (as diagonais). Quantos cabos existem?",
+    "alternativas": [
+      "16",
+      "20",
+      "28",
+      "40"
+    ],
+    "resposta_correta": "20",
+    "resolucao_detalhada": "Ligações entre quaisquer 2 vértices: C₈,₂ = 28.\nDessas, 8 são lados do octógono (vértices consecutivos).\nDiagonais: 28 − 8 = 20 cabos. (Fórmula: n(n − 3)/2 = 8 × 5 / 2 = 20.)"
+  },
+  {
+    "id": 40,
+    "fase": 4,
+    "nivel": "Avançado",
+    "enunciado": "O código da porta blindada é formado por 6 números distintos escolhidos entre 1 e 20, e a ordem em que são escolhidos não importa. Quantos códigos são possíveis?",
+    "alternativas": [
+      "120",
+      "19.380",
+      "38.760",
+      "27.907.200"
+    ],
+    "resposta_correta": "38.760",
+    "resolucao_detalhada": "A ordem não importa: combinação simples.\nC₂₀,₆ = (20 × 19 × 18 × 17 × 16 × 15) / 6! = 27.907.200 / 720 = 38.760 códigos."
+  },
+  {
+    "id": 41,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Uma comissão de 4 pessoas será escolhida entre 6 homens e 5 mulheres da equipe para entrar no cofre. Quantas comissões têm PELO MENOS 2 mulheres?",
+    "alternativas": [
+      "100",
+      "150",
+      "215",
+      "330"
+    ],
+    "resposta_correta": "215",
+    "resolucao_detalhada": "Total sem restrição: C₁₁,₄ = 330.\nRetiramos os casos proibidos:\n• 0 mulheres: C₆,₄ = 15\n• 1 mulher: C₅,₁ × C₆,₃ = 5 × 20 = 100\nResultado: 330 − 15 − 100 = 215 comissões.\n(Conferindo direto: 2M = 10×15 = 150; 3M = 10×6 = 60; 4M = 5; 150 + 60 + 5 = 215.)"
+  },
+  {
+    "id": 42,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Quantos anagramas da palavra BERLIM têm as letras B e E sempre JUNTAS (em qualquer ordem)?",
+    "alternativas": [
+      "120",
+      "240",
+      "480",
+      "720"
+    ],
+    "resposta_correta": "240",
+    "resolucao_detalhada": "Tratamos B e E como um único bloco. Ficam 5 elementos: [BE], R, L, I, M → 5! = 120.\nDentro do bloco, B e E podem trocar de lugar: 2! = 2.\nTotal: 120 × 2 = 240 anagramas."
+  },
+  {
+    "id": 43,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Seis integrantes, entre eles Tóquio e Rio, vão se posicionar em fila na porta do cofre. Em quantas filas Tóquio e Rio ficam SEPARADOS (não lado a lado)?",
+    "alternativas": [
+      "240",
+      "480",
+      "600",
+      "720"
+    ],
+    "resposta_correta": "480",
+    "resolucao_detalhada": "Total de filas: 6! = 720.\nFilas com os dois juntos: bloco [TR] + 4 pessoas = 5! × 2! = 240.\nSeparados = total − juntos = 720 − 240 = 480 filas."
+  },
+  {
+    "id": 44,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "A senha do cofre tem 4 algarismos DISTINTOS e NÃO pode começar com 0. Quantas senhas são possíveis?",
+    "alternativas": [
+      "3.024",
+      "4.032",
+      "4.536",
+      "5.040"
+    ],
+    "resposta_correta": "4.536",
+    "resolucao_detalhada": "1ª posição: 9 opções (1 a 9, sem o zero).\n2ª posição: 9 opções (o zero volta, mas sai o já usado).\n3ª posição: 8 opções. 4ª posição: 7 opções.\nPFC: 9 × 9 × 8 × 7 = 4.536 senhas."
+  },
+  {
+    "id": 45,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Quantos números de 3 algarismos DISTINTOS e PARES podem ser formados com os algarismos de 0 a 9?",
+    "alternativas": [
+      "256",
+      "320",
+      "328",
+      "360"
+    ],
+    "resposta_correta": "328",
+    "resolucao_detalhada": "Dividimos pelo último algarismo (que define a paridade):\n• Termina em 0: 1ª posição 9 opções, 2ª posição 8 → 9 × 8 = 72.\n• Termina em 2, 4, 6 ou 8 (4 opções): 1ª posição não pode ser 0 nem o final → 8 opções; 2ª posição → 8 opções. 4 × 8 × 8 = 256.\nTotal: 72 + 256 = 328 números."
+  },
+  {
+    "id": 46,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Quantos anagramas da palavra DENVER começam com CONSOANTE?",
+    "alternativas": [
+      "120",
+      "180",
+      "240",
+      "360"
+    ],
+    "resposta_correta": "240",
+    "resolucao_detalhada": "DENVER tem 6 letras com o E repetido 2 vezes: total = 6! / 2! = 360.\nComeçando com vogal (E): sobram D, N, V, E, R, todas distintas → 5! = 120.\nComeçando com consoante: 360 − 120 = 240 anagramas."
+  },
+  {
+    "id": 47,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Uma equipe de 5 pessoas será escolhida entre 10 integrantes. O Professor DEVE estar na equipe e Berlim NÃO pode estar. Quantas equipes são possíveis?",
+    "alternativas": [
+      "56",
+      "70",
+      "126",
+      "252"
+    ],
+    "resposta_correta": "70",
+    "resolucao_detalhada": "O Professor já está garantido (sobram 4 vagas) e Berlim está excluído.\nRestam 10 − 2 = 8 pessoas para 4 vagas, sem ordem:\nC₈,₄ = (8 × 7 × 6 × 5) / 24 = 70 equipes."
+  },
+  {
+    "id": 48,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "De 8 membros, 3 serão escolhidos para entrar no cofre (sem distinção de função) e, entre os que sobrarem, 1 será o líder do lado de fora. De quantas maneiras isso pode ser feito?",
+    "alternativas": [
+      "56",
+      "168",
+      "280",
+      "336"
+    ],
+    "resposta_correta": "280",
+    "resolucao_detalhada": "Grupo do cofre (ordem não importa): C₈,₃ = 56.\nLíder externo entre os 5 restantes: 5 opções.\nPFC: 56 × 5 = 280 maneiras."
+  },
+  {
+    "id": 49,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Uma senha de 5 dígitos (0 a 9, podendo repetir) precisa ter PELO MENOS UM algarismo 7. Quantas senhas satisfazem essa condição?",
+    "alternativas": [
+      "30.240",
+      "40.951",
+      "50.000",
+      "59.049"
+    ],
+    "resposta_correta": "40.951",
+    "resolucao_detalhada": "Use o complementar: total − senhas SEM nenhum 7.\nTotal: 10⁵ = 100.000.\nSem o 7 (9 opções por posição): 9⁵ = 59.049.\nCom pelo menos um 7: 100.000 − 59.049 = 40.951 senhas."
+  },
+  {
+    "id": 50,
+    "fase": 5,
+    "nivel": "Difícil",
+    "enunciado": "Quantos anagramas da palavra MOSCOU têm todas as VOGAIS JUNTAS?",
+    "alternativas": [
+      "24",
+      "36",
+      "72",
+      "144"
+    ],
+    "resposta_correta": "72",
+    "resolucao_detalhada": "Vogais: O, O, U → formam um bloco. Elementos: [OOU], M, S, C = 4 elementos → 4! = 24.\nDentro do bloco, O, O, U se permutam com repetição: 3! / 2! = 3.\nTotal: 24 × 3 = 72 anagramas."
+  }
+]

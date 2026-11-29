@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#121212">
+  <title>Operação Casa da Moeda · Escape Room de Análise Combinatória</title>
+  <meta name="description" content="Escape room educativo de Análise Combinatória: destrave as 5 camadas de segurança do cofre antes que a polícia chegue.">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- Botão de som: visível em todas as telas -->
+  <button id="btn-som" class="btn-som" type="button" aria-label="Desligar som" title="Mutar / Desmutar">
+    <span class="icone-som" aria-hidden="true">🔊</span>
+  </button>
+
+  <!-- ===================== TELA INICIAL ===================== -->
+  <section id="tela-inicio" class="tela ativa" aria-labelledby="titulo-jogo">
+    <div class="inicio-conteudo">
+      <div class="selo" aria-hidden="true">
+        <span class="selo-anel"></span>
+        <span class="selo-centro">$</span>
+      </div>
+      <p class="sobretitulo">Escape Room · Análise Combinatória</p>
+      <h1 id="titulo-jogo" class="titulo">Operação<br><span>Casa da Moeda</span></h1>
+
+      <div class="cartao briefing">
+        <h2>📁 Briefing da missão</h2>
+        <p>Vocês estão no sistema de segurança subterrâneo do <strong>Banco Central</strong>.
+          O <strong class="vermelho">alarme silencioso</strong> foi disparado e a polícia está a caminho.
+          Para escapar com o ouro, destravem as <strong class="dourado">5 camadas de segurança</strong>
+          resolvendo enigmas de contagem.</p>
+      </div>
+
+      <div class="cartao regras">
+        <h2>📜 Regras</h2>
+        <ul>
+          <li><span class="chip">⏱ 15:00</span> Cronômetro geral. Se zerar, vocês são presos.</li>
+          <li><span class="chip">🔓 12</span> acertos para abrir o cofre, distribuídos em 5 fases (1, 2, 2, 3 e 4 pinos).</li>
+          <li><span class="chip">🚨 5</span> erros = 100% de rastreamento policial. Fim de jogo.</li>
+          <li>Errou? Os pinos já destravados <strong>continuam</strong>, mas chega uma <strong>questão nova</strong> do mesmo nível e a resolução aparece para você aprender.</li>
+        </ul>
+        <ol class="fases-lista">
+          <li><b>Portão Externo</b> · PFC</li>
+          <li><b>Hall dos Lasers</b> · Permutações</li>
+          <li><b>Sala de Servidores</b> · Arranjos</li>
+          <li><b>Antecâmara Blindada</b> · Combinações</li>
+          <li><b>Cofre Principal</b> · Restrições</li>
+        </ol>
+      </div>
+
+      <button id="btn-iniciar" class="btn btn-principal" type="button">Iniciar Invasão</button>
+      <p class="dica-som">🎧 Use fone de ouvido para a experiência completa.</p>
+    </div>
+  </section>
+
+  <!-- ===================== TELA DE JOGO ===================== -->
+  <section id="tela-jogo" class="tela" aria-label="Jogo">
+    <!-- HUD superior -->
+    <header class="hud">
+      <div class="hud-linha">
+        <div class="hud-bloco hud-tempo" aria-live="off">
+          <span class="hud-rotulo">Tempo</span>
+          <span id="hud-tempo" class="hud-valor">15:00</span>
+        </div>
+        <div class="hud-bloco">
+          <span class="hud-rotulo">Fase</span>
+          <span class="hud-valor"><span id="hud-fase">1</span>/<span id="hud-total-fases">5</span></span>
+        </div>
+        <div class="hud-bloco hud-pinos-bloco">
+          <span class="hud-rotulo">Pinos</span>
+          <div id="hud-pinos" class="pinos" aria-label="Pinos destravados"></div>
+        </div>
+      </div>
+      <div class="rastreio" aria-label="Nível de rastreamento policial">
+        <div class="rastreio-topo">
+          <span>🚨 Rastreamento policial</span>
+          <span id="hud-rastreio-txt">0%</span>
+        </div>
+        <div class="barra"><div id="hud-rastreio" class="barra-preenchida"></div></div>
+      </div>
+      <div class="progresso-cofre" aria-hidden="true">
+        <div id="progresso-geral" class="progresso-preenchido"></div>
+      </div>
+    </header>
+
+    <main class="area-jogo">
+      <article class="cartao sala">
+        <p class="sala-nivel"><span id="sala-nivel">Fácil</span> · Camada <span id="sala-numero">1</span></p>
+        <h2 id="sala-nome" class="sala-nome">Portão de Acesso Externo</h2>
+        <p id="sala-narrativa" class="sala-narrativa"></p>
+      </article>
+
+      <article class="cartao questao" aria-live="polite">
+        <p class="questao-rotulo">🧩 Enigma</p>
+        <p id="questao-enunciado" class="questao-enunciado"></p>
+        <div id="alternativas" class="alternativas" role="group" aria-label="Alternativas"></div>
+      </article>
+
+      <article id="feedback" class="cartao feedback oculto" aria-live="assertive">
+        <h3 id="feedback-titulo" class="feedback-titulo"></h3>
+        <p id="feedback-texto" class="feedback-texto"></p>
+        <details id="feedback-detalhes" class="resolucao">
+          <summary>Ver resolução</summary>
+          <pre id="feedback-resolucao"></pre>
+        </details>
+        <button id="btn-continuar" class="btn btn-principal" type="button">Continuar</button>
+      </article>
+    </main>
+  </section>
+
+  <!-- ===================== TELA DE TRANSIÇÃO ===================== -->
+  <section id="tela-transicao" class="tela" aria-live="polite">
+    <div class="transicao-conteudo">
+      <div class="porta">
+        <div class="porta-folha esquerda"></div>
+        <div class="porta-folha direita"></div>
+        <div class="volante" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <p class="transicao-status">Camada <span id="transicao-fase-antiga">1</span> destravada</p>
+      <h2 id="transicao-proxima" class="transicao-proxima">Hall dos Detectores de Laser</h2>
+      <p class="transicao-sub">Avançando para a próxima sala…</p>
+    </div>
+  </section>
+
+  <!-- ===================== TELA FINAL (VITÓRIA / DERROTA) ===================== -->
+  <section id="tela-fim" class="tela" aria-labelledby="fim-titulo">
+    <div class="fim-conteudo">
+      <div id="fim-icone" class="fim-icone" aria-hidden="true">🏆</div>
+      <h2 id="fim-titulo" class="fim-titulo">Cofre aberto!</h2>
+      <p id="fim-texto" class="fim-texto"></p>
+      <div class="cartao resumo">
+        <h3>Relatório da operação</h3>
+        <dl>
+          <div><dt>⏱ Tempo restante</dt><dd id="fim-tempo">00:00</dd></div>
+          <div><dt>✅ Questões resolvidas</dt><dd id="fim-acertos">0/12</dd></div>
+          <div><dt>❌ Total de erros</dt><dd id="fim-erros">0/5</dd></div>
+          <div><dt>🔐 Camadas destravadas</dt><dd id="fim-fases">0/5</dd></div>
+        </dl>
+      </div>
+      <button id="btn-reiniciar" class="btn btn-principal" type="button">Jogar Novamente</button>
+    </div>
+  </section>
+
+  <noscript><p class="noscript">Este jogo precisa de JavaScript ativado.</p></noscript>
+  <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
